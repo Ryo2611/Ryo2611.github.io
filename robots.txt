@@ -1,4 +1,4 @@
 User-agent: *
 Disallow:
 
-Sitemap: https://ryo2611.github.io/al-folio/sitemap.xml
+Sitemap: https://ryo2611.github.io/sitemap.xml
